@@ -1,0 +1,32 @@
+
+# Requirements for the Robot Framework-based automation framework
+# Using Browser library (Playwright) for web automation
+# Other useful Robot Framework libraries for various functionalities
+# Database, HTTP requests, data generation, JSON, HTML, XML handling, linting, parallel execution, SSH, Excel, MySQL
+# Ensure compatibility with Python 3.8+
+# Must Use virtual environment
+# Example: python -m venv venv
+# Activate with: .\venv\Scripts\activate  (Windows) or source venv/bin/activate (Mac/Linux)
+# Install with: pip install -r requirements.txt
+# To freeze current environment packages: pip freeze > requirements.txt
+# To install specific versions, specify them like: package==version
+# Example: robotframework==4.0.3
+# Always test in a clean environment to avoid dependency conflicts
+robotframework
+robotframework-browser
+robotframework-seleniumlibrary
+robotframework-databaselibrary
+robotframework-requests
+robotframework-faker
+robotframework-jsonlibrary
+robotframework-htmllibrary
+robotframework-lint
+robotframework-pabot
+robotframework-sshlibrary
+robotframework-xml
+playwright
+openpyxl
+pymysql
+
+# After running pip install -r requirements.txt, you must also install the Playwright browsers:
+# rfbrowser init
